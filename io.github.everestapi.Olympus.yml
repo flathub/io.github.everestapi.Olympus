@@ -52,8 +52,8 @@ modules:
       - install -Dm644 /app/opt/olympus/io.github.everestapi.Olympus.metainfo.xml /app/share/metainfo/io.github.everestapi.Olympus.metainfo.xml
     sources:
       - type: archive
-        url: https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6000/artifacts?artifactName=linux.main&%24format=zip
-        sha256: 9f5e750d3e751811464dbb28cd7d82fb0627883adac80d4a5e426f53cfa5d171
+        url: https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6029/artifacts?artifactName=linux.main&%24format=zip
+        sha256: 4bb119ef58f4fa40d5d3c755603aa9c7bce2bb346640d1e5d282069a29cb1da7
         dest-filename: build.zip
         x-checker-data:
           type: json
